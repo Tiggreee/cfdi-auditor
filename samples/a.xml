@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Fecha="2026-11-01T10:00:00" TipoDeComprobante="I" FormaPago="03" MetodoPago="PUE" Total="1250.50">
+ <cfdi:Emisor Rfc="GAS850101AB1" Nombre="EMISOR a" RegimenFiscal="601"/>
+ <cfdi:Receptor Rfc="XAXX010101000" Nombre="CLIENTE" UsoCFDI="G03"/>
+ <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" Descripcion="Magna gasoline 60 liters" ValorUnitario="1250.50" Importe="1250.50"/></cfdi:Conceptos>
+ <cfdi:Complemento><tfd:TimbreFiscalDigital Version="1.1" UUID="11111111-1111-1111-1111-111111111111"/></cfdi:Complemento>
+</cfdi:Comprobante>

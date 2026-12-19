@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Fecha="2026-11-03T10:00:00" TipoDeComprobante="I" FormaPago="99" MetodoPago="PPD" Total="18000.00">
+ <cfdi:Emisor Rfc="REN800101ZZ3" Nombre="EMISOR c" RegimenFiscal="601"/>
+ <cfdi:Receptor Rfc="XAXX010101000" Nombre="CLIENTE" UsoCFDI="G03"/>
+ <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" Descripcion="Commercial premises rent November" ValorUnitario="18000.00" Importe="18000.00"/></cfdi:Conceptos>
+ <cfdi:Complemento><tfd:TimbreFiscalDigital Version="1.1" UUID="33333333-3333-3333-3333-333333333333"/></cfdi:Complemento>
+</cfdi:Comprobante>

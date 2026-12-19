@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Fecha="2026-11-04T10:00:00" TipoDeComprobante="I" FormaPago="03" MetodoPago="PUE" Total="9800.00">
+ <cfdi:Emisor Rfc="AAAA620217U54" Nombre="EMISOR d" RegimenFiscal="601"/>
+ <cfdi:Receptor Rfc="XAXX010101000" Nombre="CLIENTE" UsoCFDI="G03"/>
+ <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" Descripcion="Administrative consulting" ValorUnitario="9800.00" Importe="9800.00"/></cfdi:Conceptos>
+ <cfdi:Complemento><tfd:TimbreFiscalDigital Version="1.1" UUID="44444444-4444-4444-4444-444444444444"/></cfdi:Complemento>
+</cfdi:Comprobante>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Fecha="2026-11-02T10:00:00" TipoDeComprobante="I" FormaPago="01" MetodoPago="PUE" Total="3500.00">
+ <cfdi:Emisor Rfc="PAP900101XY2" Nombre="EMISOR b" RegimenFiscal="601"/>
+ <cfdi:Receptor Rfc="XAXX010101000" Nombre="CLIENTE" UsoCFDI="G03"/>
+ <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" Descripcion="Bond paper reams and toner" ValorUnitario="3500.00" Importe="3500.00"/></cfdi:Conceptos>
+ <cfdi:Complemento><tfd:TimbreFiscalDigital Version="1.1" UUID="22222222-2222-2222-2222-222222222222"/></cfdi:Complemento>
+</cfdi:Comprobante>
